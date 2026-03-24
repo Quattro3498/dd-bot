@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IP Table</title>
+  <style>
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table, th, td {
+      border: 1px solid black;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+    button {
+      margin: 5px;
+      padding: 8px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .shutdown {
+      background-color: red;
+    }
+
+    .refresh:hover {
+      background-color: #45a049;
+    }
+
+    .shutdown:hover {
+      background-color: rgb(180, 0, 0);
+    }
+
+    .status {
+      height: 10px;
+      width: 10px;
+      background-color: rgb(77, 77, 77);
+      border-radius: 50%;
+      display: block;
+      margin: auto;
+    }
+
+    .refresh:disabled {
+      opacity: 0.4;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>IP Table</h1>
+
+  <!-- Tabella con i dati della query -->
+  <table>
+    <thead>
+      <tr>
+        <th>IP</th>
+        <th>First Start</th>
+        <th>Last Start</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% if (result && result.length > 0) { %>
+        <% result.forEach(row => { %>
+          <tr>
+            <td><%= row.ip + ":" + row.port %></td>
+            <td><%= row.firstStart %></td>
+            <td><%= row.lastStart %></td>
+            <td>
+              <div class="status" id="status_<%= row.ip + ':' + row.port %>"></div>
+            </td>
+            <td>
+              <button class="refresh" onclick="refresh(`<%= row.ip + ':' + row.port %>`, this)">Refresh</button>
+
+              <button class="shutdown" onclick="shutdown(`<%= row.ip + ':' + row.port %>`, this)">Shutdown</button>
+
+              <button class="crypt" onclick="crypt('<%= row.ip %>', '<%= row.port %>', this)">Crypt</button>
+
+              <button class="decript" onclick="decrypt('<%= row.ip %>', '<%= row.port %>', this)">Decrypt</button>
+            </td>
+          </tr>
+        <% }) %>
+      <% } else { %>
+        <tr>
+          <td colspan="4">No data available</td>
+        </tr>
+      <% } %>
+    </tbody>
+  </table>
+    <script src="./static/js/functions/keygenerator.js"></script>
+    <script src="./static/js/functions/primenumber.js"></script>
+    <script src="./static/js/servers_script.js"></script>
+
+    <script>
+        <% result.forEach(row => { %>
+          refresh('<%= row.ip + ":" + row.port %>', null)
+        <% }) %>
+    </script>
+</body>
+</html>

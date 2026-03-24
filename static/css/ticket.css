@@ -1,0 +1,397 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: sans-serif;
+}
+
+*::-webkit-scrollbar {
+    display: none;
+}
+
+*::-webkit-scrollbar {
+    display: none;
+}
+
+.nav {
+    position: relative;
+    height: 60px;
+    width: 100%;
+    background-color: rgb(44, 47, 51);
+    box-shadow: 0px 1px black;
+}
+
+.nav p {
+    position: relative;
+    top: 50%;
+    left: 3px;
+    transform: translate(0, -50%);
+    color: white;
+    font-size: 35px;
+}
+
+body {
+    background-color: #36393f;
+}
+
+.messages {
+    position: relative;
+    top: 30px;
+    left: 12px;
+    overflow-y: scroll;
+}
+
+.initializer {
+    height: 180px;
+    overflow: hidden;
+}
+
+.initializer .title {
+    position: relative;
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.initializer .date {
+    color: rgba(214, 214, 214, 0.781);
+    font-size: 15px;
+}
+
+.initializer .hashtag {
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    background-color: gray;
+}
+
+.initializer i {
+    position: relative;
+    font-size: 45px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+.message {
+    position: relative;
+    color: white;
+    height: max-content;
+    max-width: 800px;
+    padding-bottom: 20px;
+}
+
+.message .avatar {
+    float: left;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    margin-right: 5px;
+    background-size: 100%;
+}
+
+.message .author {
+    padding-right: 5px;
+    float: left;
+    font-size: 20px;
+}
+
+.message .time {
+    position: relative;
+    top: 10px;
+    color: #99aab5;
+    float: left;
+    font-size: 10px;
+}
+
+.message .content {
+    position: relative;
+    left: 37px;
+}
+
+.message img {
+    position: relative;
+    top: 10px;
+    max-width: 250px;
+    overflow: hidden;
+    left: 37px;
+}
+
+.file {
+    left: 37px;
+    margin-top: 10px;
+    position: relative;
+    width: fit-content;
+    max-width: 500px;
+    height: 75px;
+    background-color: #2f3136;
+    border-radius: 3px;
+    color: #2493f4;
+    font-size: 25px;
+}
+
+.file .text {
+    display: inline-block;
+    width: fit-content;
+}
+
+.file .text .size {
+    color: #656b76;
+    font-size: 20px;
+}
+
+.file i {
+    font-size: 55px;
+    padding: 10px;
+    color: white;
+}
+
+.file button {
+    background-color: transparent;
+    position: relative;
+    right: 0;
+    top: -10px;
+    margin-right: 10px;
+    width: fit-content;
+    height: fit-content;
+}
+
+.file button i {
+    font-size: 30px;
+}
+
+.tag {
+    background-color: #3e416e;
+}
+
+.tag:hover {
+    background-color: #5f67ee
+}
+
+.embed {
+    background-color: #23272a;
+    border-left: 5px solid #7289da;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.embed-title {
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.embed-description {
+    color: #b9bbbe;
+    font-size: 14px;
+}
+
+.embed-footer {
+    font-size: 12px;
+    color: #b9bbbe;
+    margin-top: 10px;
+} */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: sans-serif;
+}
+
+*::-webkit-scrollbar {
+    display: none;
+}
+
+*::-webkit-scrollbar {
+    display: none;
+}
+
+.nav {
+    position: relative;
+    height: 60px;
+    width: 100%;
+    background-color: rgb(44, 47, 51);
+    box-shadow: 0px 1px black;
+}
+
+.nav p {
+    position: relative;
+    top: 50%;
+    left: 3px;
+    transform: translate(0, -50%);
+    color: white;
+    font-size: 35px;
+}
+
+body {
+    background-color: #36393f;
+}
+
+.messages {
+    position: relative;
+    top: 30px;
+    left: 12px;
+    overflow-y: scroll;
+}
+
+.initializer {
+    height: 180px;
+    overflow: hidden;
+}
+
+.initializer .title {
+    position: relative;
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.initializer .date {
+    color: rgba(214, 214, 214, 0.781);
+    font-size: 15px;
+}
+
+.initializer .hashtag {
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    background-color: gray;
+}
+
+.initializer i {
+    position: relative;
+    font-size: 45px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+.message {
+    position: relative;
+    color: white;
+    height: max-content;
+    max-width: 800px;
+    padding-bottom: 20px;
+}
+
+.message .avatar {
+    float: left;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin-right: 5px;
+    background-size: 100%;
+}
+
+.message .author {
+    padding-right: 5px;
+    float: left;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 7px;
+}
+
+.message .time {
+    position: relative;
+    top: 5px;
+    color: #99aab5;
+    float: left;
+    font-size: 13px;
+}
+
+.message .content {
+    position: relative;
+    padding-left: 55px;
+    top: -10px;
+}
+
+.message img {
+    position: relative;
+    top: 10px;
+    max-width: 250px;
+    overflow: hidden;
+    left: 37px;
+}
+
+.file {
+    left: 37px;
+    margin-top: 10px;
+    position: relative;
+    width: fit-content;
+    max-width: 500px;
+    height: 75px;
+    background-color: #2f3136;
+    border-radius: 3px;
+    color: #2493f4;
+    font-size: 25px;
+}
+
+.file .text {
+    display: inline-block;
+    width: fit-content;
+}
+
+.file .text .size {
+    color: #656b76;
+    font-size: 20px;
+}
+
+.file i {
+    font-size: 55px;
+    padding: 10px;
+    color: white;
+}
+
+.file button {
+    background-color: transparent;
+    position: relative;
+    right: 0;
+    top: -10px;
+    margin-right: 10px;
+    width: fit-content;
+    height: fit-content;
+}
+
+.file button i {
+    font-size: 30px;
+}
+
+.tag {
+    background-color: #3e416e;
+}
+
+.tag:hover {
+    background-color: #5f67ee
+}
+
+.embed {
+    position: relative;
+    background-color: #23272a;
+    border-left: 5px solid #7289da;
+    padding: 10px;
+    border-radius: 5px;
+    margin-left: 55px;
+    top: -5px;
+}
+
+.embed-title {
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.embed-description {
+    color: #b9bbbe;
+    font-size: 14px;
+}
+
+.embed-footer {
+    font-size: 12px;
+    color: #b9bbbe;
+    margin-top: 10px;
+}

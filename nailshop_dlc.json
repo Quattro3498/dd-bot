@@ -1,0 +1,74 @@
+{
+    "decorationdlc-teddy": {
+        "dlcAddon": true,
+        "locked": true,
+        "category": "3",
+        "img": "https://dreamdev.store:3002/static/nailshop/dlc/official-decoration/teddy.png",
+        "redirectURL": "https://dreamdev.tebex.io/package/6171499",
+        "id": null
+    },
+    "effectsdlc-lucid": {
+        "dlcAddon": true,
+        "locked": true,
+        "category": "2",
+        "img": "https://dreamdev.store:3002/static/nailshop/dlc/official-effect/lucid.png",
+        "redirectURL": "https://dreamdev.tebex.io/package/6091515",
+        "id": null
+    },
+    "effectsdlc-glow": {
+        "dlcAddon": true,
+        "locked": true,
+        "category": "2",
+        "img": "https://dreamdev.store:3002/static/nailshop/dlc/official-effect/glow.png",
+        "redirectURL": "https://dreamdev.tebex.io/package/6136851",
+        "id": null
+    },
+    "frenchdlc-design01": {
+        "dlcAddon": true,
+        "locked": true,
+        "category": "1",
+        "img": "https://dreamdev.store:3002/static/nailshop/dlc/dream-tebex/pattern-french_dlc.png",
+        "redirectURL": "https://dreamdev.tebex.io/package/6218792",
+        "id": null
+    },
+    "morecolordlc_blue-light1": {
+        "dlcAddon": true,
+        "locked": true,
+        "category": "0",
+        "img": "https://dreamdev.store:3002/static/nailshop/dlc/dream-tebex/background-morecolor_dlc.png",
+        "redirectURL": "https://dreamdev.tebex.io/package/6247351",
+        "id": null
+    },
+    "cartoondlc-design01": {
+        "dlcAddon": true,
+        "locked": true,
+        "category": "1",
+        "img": "https://dreamdev.store:3002/static/nailshop/dlc/dream-tebex/pattern-cartoon_dlc.png",
+        "redirectURL": "https://dreamdev.tebex.io/package/6257892",
+        "id": null
+    },
+    "flowerdlc-sakura": {
+        "dlcAddon": true,
+        "locked": true,
+        "category": "3",
+        "img": "https://dreamdev.store:3002/static/nailshop/dlc/dream-tebex/decoration-flower_dlc.png",
+        "redirectURL": "https://dreamdev.tebex.io/package/6283247",
+        "id": null
+    },
+    "fadeddlc-design01": {
+        "dlcAddon": true,
+        "locked": true,
+        "category": "1",
+        "img": "https://dreamdev.store:3002/static/nailshop/dlc/dream-tebex/pattern-faded_dlc.png",
+        "redirectURL": "https://dreamdev.tebex.io/package/6321336",
+        "id": null
+    },
+    "effectsdlc-gel": {
+        "dlcAddon": true,
+        "locked": true,
+        "category": "2",
+        "img": "https://dreamdev.store:3002/static/nailshop/dlc/official-effect/gel.png",
+        "redirectURL": "https://dreamdev.tebex.io/package/6513551",
+        "id": null
+    }
+}

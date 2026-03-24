@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Development Log System</title>
+    <style>
+        /* Impostazioni generali */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #2f3136;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #202225;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            color: #7289da;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+            margin: 0;
+        }
+
+        .container {
+            flex: 1;
+            width: 100%;
+            padding: 20px;
+            overflow-y: auto;
+            box-sizing: border-box;
+        }
+
+        .table-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #36393f;
+            border-radius: 10px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table thead {
+            background-color: #202225;
+            position: sticky;
+            top: 0;
+            z-index: 1;
+        }
+
+        table th, table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #42464d;
+        }
+
+        table th {
+            color: #7289da;
+            font-size: 1.1em;
+        }
+
+        table tr:hover {
+            background-color: #42464d;
+        }
+
+        table td {
+            font-size: 1em;
+            color: #ffffff;
+        }
+
+        .go-ticket-btn {
+            background-color: #7289da;
+            color: #ffffff;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 5px;
+            font-size: 0.9em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+
+        .go-ticket-btn:hover {
+            background-color: #5a6faa;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            table th, table td {
+                padding: 10px;
+            }
+
+            .add-ticket-btn, .go-ticket-btn {
+                padding: 8px 16px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dream Development Log System</h1>
+    </header>
+    <div class="container">
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ticket Name</th>
+                        <th>Ticket Number</th>
+                        <th>Opened By</th>
+                        <th>Opening Date</th>
+                        <th>Category</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    <% for (let i = 0; i < tickets.length; i++) { %>
+                        <p></p>
+
+                        <tr>
+                            <td><%= tickets[i].ticket_name %></td>
+                            <td>#<%= tickets[i].ticket_index %></td>
+                            <td><%= tickets[i].user_name %></td>
+                            <td><%= tickets[i].open_time %></td>
+                            <td><%= tickets[i].cat_id %></td>
+                            <td><a class="go-ticket-btn" href="http://dreamdev.store:3000/<%= tickets[i].ticket_id %>">Vai al ticket</a></td>
+                        </tr>
+
+                    <% } %>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
